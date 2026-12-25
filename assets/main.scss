@@ -3,3 +3,23 @@
 ---
 
 @import "styles";
+
+header.masthead {
+  width: calc(100% - 32px);
+  max-width: 900px;
+  margin: 80px auto 40px;
+  aspect-ratio: 16 / 9;
+  display: flex;
+  align-items: center;
+}
+header.masthead .page-heading,
+header.masthead .post-heading { padding: 20px 0; }
+
+#mainNav .navbar-brand,
+#mainNav .nav-link,
+#mainNav .navbar-toggler { color: #222 !important; }
+
+@media (max-width: 600px) {
+  header.masthead h1 { font-size: 28px; }
+  header.masthead .subheading { font-size: 17px; }
+}
