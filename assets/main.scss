@@ -5,7 +5,8 @@
 @import "styles";
 
 header.masthead {
-  width: calc(100% - 32px);
+  width: 100% ;
+
   max-width: 900px;
   margin: 60px auto 30px;
   aspect-ratio: 2 / 1;
